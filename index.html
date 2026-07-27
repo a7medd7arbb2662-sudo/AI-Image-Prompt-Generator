@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Image Prompt Generator | Ahmed Harb</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background"></div>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+            <span>AI Prompt Generator</span>
+
+        </div>
+
+        <div class="nav-right">
+
+            <button id="themeBtn">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <h1>Create Amazing AI Prompts</h1>
+
+        <p>
+
+            Professional prompts for Midjourney,
+            Flux, Stable Diffusion,
+            DALL·E and more.
+
+        </p>
+
+    </section>
+
+    <!-- Search -->
+
+    <section class="search-section">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search prompts...">
+
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+
+    <section class="categories">
+
+        <button class="category active" data-category="All">All</button>
+
+        <button class="category" data-category="Product">Product</button>
+
+        <button class="category" data-category="Portrait">Portrait</button>
+
+        <button class="category" data-category="Fashion">Fashion</button>
+
+        <button class="category" data-category="Cars">Cars</button>
+
+        <button class="category" data-category="Food">Food</button>
+
+        <button class="category" data-category="Architecture">Architecture</button>
+
+        <button class="category" data-category="Logo">Logo</button>
+
+        <button class="category" data-category="Fantasy">Fantasy</button>
+
+        <button class="category" data-category="Cyberpunk">Cyberpunk</button>
+
+    </section>
+
+    <!-- Stats -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+
+            <h2 id="promptCount">0</h2>
+
+            <p>Prompts</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2 id="favoriteCount">0</h2>
+
+            <p>Favorites</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>100%</h2>
+
+            <p>Free</p>
+
+        </div>
+
+    </section>
+
+    <!-- Prompt Grid -->
+
+    <main>
+
+        <div id="promptContainer" class="prompt-grid">
+
+        </div>
+
+    </main>
+
+    <!-- Scroll Button -->
+
+    <button id="scrollTop">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>Made by Ahmed Harb</h3>
+
+        <p>
+
+            AI Image Prompt Generator
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
